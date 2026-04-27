@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma Legal</title>
+    <link rel="stylesheet" href="Estilostext.css">
+</head>
+<body>
+
+    <div class="navbar">
+
+        <a href="Inicio.html" class="boton_Inicio">
+            <span class="texto">Inicio</span>
+        </a>
+
+        <a href="documentos/como demandar.pdf" target="_blank" class="boton_como demandar">
+            <span class="texto">Como Demandar</span>
+        </a>
+
+        <a href="documentos/documento.pdf" target="_blank" class="boton_Documentos">
+            <span class="texto">Documentos</span>
+        </a>
+
+        <!-- AQUÍ YA ABRE OTRA PESTAÑA -->
+        <a href="asesoria.html" target="_blank" class="boton_Asesoria">
+            <span class="texto">Asesoria</span>
+        </a>
+
+    </div>
+
+    <div class="header">
+        <div class="header-content">
+            <h1>CONÓCENOS &amp; PODEMOS AYUDARTE</h1>
+            <p>Somos una plataforma digital creatil para orientante, y ayudarte a comprender los pasos necesarios para iniciar un proseso legal.</p>
+            
+            <a href="#" class="boton-consulta" onclick="mostrarAreas()">
+                Solicitar Consulta
+            </a>
+        </div>
+
+        <div class="header-image">
+            <img src="imagenes/logotipo.jpg" alt="Balanza de la justicia y libro abierto">
+        </div>
+    </div>
+
+    <div class="areas oculto" id="areas">
+        <h2>Áreas de atención jurídica</h2>
+        <div class="areas-grid">
+
+            <a href="documentos/derecho civil.pdf" download="Guia_Derecho_Civil" class="area-card">  
+                <img src="imagenes/civil.jpg">
+                <h3>Derecho Civil</h3>
+                <p>Conflictos relacionados con contratos, propiedades o deudas.</p>
+            </a>
+
+            <a href="documentos/derecho familiar.pdf" download="Guia_Derecho_Familiar" class="area-card">
+                <img src="imagenes/familiar.jpg">
+                <h3>Derecho Familiar</h3>
+                <p>Divorcio, pensión alimenticia, custodia y patria potestad.</p>
+            </a>
+
+            <a href="documentos/derecho laboral.pdf" download="Guia_Derecho_Laboral" class="area-card">
+                <img src="imagenes/laboral.png">
+                <h3>Derecho Laboral</h3>
+                <p>Conflictos entre trabajadores y empleadores.</p>
+            </a>
+
+        </div>
+    </div>
+
+    <div class="pasos">
+        <div class="pasos-list">
+            <h2>Pasos para presentar una demanda</h2>
+            <ol>
+                <li>Definir el tipo de demanda.</li>
+                <li>Reunir informacion del demandado.</li>
+                <li>Redactar la demanda.</li>
+                <li>Anexar las pruebas.</li>
+                <li>Presentar la demanda ante el juzgado competente.</li>
+                <li>Emplazamiento.</li>
+            </ol>
+        </div>
+
+        <div class="gavel-image">
+            <img src="imagenes/juez 2.jpg">
+        </div>
+    </div>
+
+    <div class="formulario">
+        <h2>Solicitar asesoría jurídica</h2>
+        <form>
+            <div class="form-grid">
+                <input type="text" placeholder="Nombre" required>
+                <input type="text" placeholder="Apellidos" required>
+                <input type="text" placeholder="Numero Telefonico" required>
+                <input type="email" placeholder="Correo Electronico" required>
+                
+                <select required>
+                    <option value="" disabled selected>Tipo De Demanda</option>
+                    <option value="civil">Derecho Civil</option>
+                    <option value="familiar">Derecho Familiar</option>
+                    <option value="laboral">Derecho Laboral</option>
+                </select>
+
+                <textarea placeholder="Mensaje" required></textarea>
+                <button type="submit">ENVIAR CONSULTA</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        function mostrarAreas(){
+            let seccion = document.getElementById("areas");
+            seccion.style.display = (seccion.style.display === "block") ? "none" : "block";
+        }
+    </script>
+
+</body>
+</html>
